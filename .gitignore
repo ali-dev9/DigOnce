@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.runtime/
+.wrangler/
+.env
+.env.*
+.dev.vars*
+.npmrc
+.secrets/
+*.pem
+*.key

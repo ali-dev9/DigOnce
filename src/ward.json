@@ -1,0 +1,78 @@
+{
+  "name": "Market Ward",
+  "referenceDate": "2026-12-19",
+  "segments": [
+    { "id": "market-service-lane", "name": "Market Service Lane", "endpoints": "Water Tank to Market Gate" },
+    { "id": "main-road", "name": "Main Road", "endpoints": "Clinic Junction to Bus Stop" }
+  ],
+  "paving": {
+    "id": "PW-028",
+    "segmentId": "market-service-lane",
+    "date": "2026-12-28",
+    "agency": "Municipal Works"
+  },
+  "orders": [
+    {
+      "id": "WO-014",
+      "sourceReference": "Utilities crew note WO-014",
+      "excerpt": "Drainage crew: Main Road, Clinic Junction to Bus Stop, 29 to 31 Dec 2026.",
+      "agency": "Drainage Unit",
+      "jobType": "drainage",
+      "segmentId": "main-road",
+      "startDate": "2026-12-29",
+      "finishDate": "2026-12-31",
+      "startWording": "29 to 31 Dec 2026",
+      "finishWording": "29 to 31 Dec 2026",
+      "dateCondition": "",
+      "permitReference": "",
+      "restorationOwner": "Drainage Unit"
+    }
+  ],
+  "examples": [
+    {
+      "id": "market-note",
+      "title": "Market lane · demo",
+      "excerpt": "Market wali gali, tank se gate tak pani ki line ki khudai, 30 Dec.",
+      "sourceReference": "Water crew message · 19 Dec 2026",
+      "agency": "Water Utility",
+      "jobType": "water",
+      "segmentId": "market-service-lane",
+      "startDate": "2026-12-30",
+      "startWording": "30 Dec",
+      "finishDate": "",
+      "finishWording": "",
+      "dateCondition": "",
+      "evidence": "tank se gate tak pani ki line ki khudai, 30 Dec"
+    },
+    {
+      "id": "main-note",
+      "title": "Nearby Main Road",
+      "excerpt": "Gas repair on Main Road from Clinic Junction to Bus Stop. Start 28 Dec 2026. Expected finish 3 Jan 2027.",
+      "sourceReference": "Gas crew schedule · 19 Dec 2026",
+      "agency": "Gas Utility",
+      "jobType": "gas",
+      "segmentId": "main-road",
+      "startDate": "2026-12-28",
+      "startWording": "28 Dec 2026",
+      "finishDate": "2027-01-03",
+      "finishWording": "3 Jan 2027",
+      "dateCondition": "",
+      "evidence": "Main Road from Clinic Junction to Bus Stop"
+    },
+    {
+      "id": "ambiguous-note",
+      "title": "Ambiguous location",
+      "excerpt": "Bazaar ke paas pani ki line ki khudai, receipt ke 5 din ke andar.",
+      "sourceReference": "Utilities receipt note",
+      "agency": "Water Utility",
+      "jobType": "water",
+      "segmentId": "",
+      "startDate": "",
+      "startWording": "",
+      "finishDate": "",
+      "finishWording": "",
+      "dateCondition": "receipt ke 5 din ke andar",
+      "evidence": "Bazaar ke paas pani ki line ki khudai"
+    }
+  ]
+}
